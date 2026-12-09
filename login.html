@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="lo">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ເຂົ້າສູ່ລະບົບ</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="card">
+    <header class="card-header">
+      <div class="logo" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round">
+          <circle cx="12" cy="12" r="1.6" fill="currentColor"/>
+          <ellipse cx="12" cy="12" rx="10" ry="4"/>
+          <ellipse cx="12" cy="12" rx="10" ry="4" transform="rotate(60 12 12)"/>
+          <ellipse cx="12" cy="12" rx="10" ry="4" transform="rotate(120 12 12)"/>
+        </svg>
+      </div>
+      <h1>ຍິນດີຕ້ອນຮັບ</h1>
+      <p>ເຂົ້າສູ່ລະບົບເພື່ອໃຊ້ງານຕໍ່</p>
+    </header>
+
+    <p id="formMessage" class="form-message" role="alert" hidden></p>
+
+    <form id="loginForm" novalidate>
+      <div class="field">
+        <label for="email">ອີເມວ</label>
+        <input id="email" name="email" type="email" autocomplete="username" placeholder="you@example.com" required aria-describedby="emailError">
+        <small id="emailError" class="error"></small>
+      </div>
+
+      <div class="field">
+        <label for="password">ລະຫັດຜ່ານ</label>
+        <div class="password-box">
+          <input id="password" name="password" type="password" autocomplete="current-password" maxlength="64" required aria-describedby="passwordError">
+          <button type="button" class="toggle" data-target="password" aria-pressed="false">ສະແດງ</button>
+        </div>
+        <small id="passwordError" class="error"></small>
+      </div>
+
+      <button type="submit" class="btn">ເຂົ້າສູ່ລະບົບ</button>
+    </form>
+
+    <button type="button" id="logout" class="btn" hidden>ອອກຈາກລະບົບ</button>
+
+    <p class="switch">ຍັງບໍ່ມີບັນຊີບໍ? <a href="register.html">ລົງທະບຽນ</a></p>
+  </main>
+
+  <script src="common.js"></script>
+  <script src="login.js"></script>
+</body>
+</html>

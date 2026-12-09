@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="lo">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ລົງທະບຽນ</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="card">
+    <header class="card-header">
+      <div class="logo" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round">
+          <circle cx="12" cy="12" r="1.6" fill="currentColor"/>
+          <ellipse cx="12" cy="12" rx="10" ry="4"/>
+          <ellipse cx="12" cy="12" rx="10" ry="4" transform="rotate(60 12 12)"/>
+          <ellipse cx="12" cy="12" rx="10" ry="4" transform="rotate(120 12 12)"/>
+        </svg>
+      </div>
+      <h1>ສ້າງບັນຊີໃໝ່</h1>
+      <p>ກະລຸນາປ້ອນຂໍ້ມູນເພື່ອລົງທະບຽນ</p>
+    </header>
+
+    <p id="formMessage" class="form-message" role="alert" hidden></p>
+
+    <form id="registerForm" novalidate>
+      <div class="field">
+        <label for="fullName">ຊື່</label>
+        <input id="fullName" name="fullName" type="text" autocomplete="name" maxlength="100" required aria-describedby="fullNameError">
+        <small id="fullNameError" class="error"></small>
+      </div>
+
+      <div class="field">
+        <label for="email">ອີເມວ</label>
+        <input id="email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required aria-describedby="emailError">
+        <small id="emailError" class="error"></small>
+      </div>
+
+      <div class="field">
+        <label for="password">ລະຫັດຜ່ານ</label>
+        <div class="password-box">
+          <input id="password" name="password" type="password" autocomplete="new-password" maxlength="64" required aria-describedby="passwordHint passwordError">
+          <button type="button" class="toggle" data-target="password" aria-pressed="false">ສະແດງ</button>
+        </div>
+        <meter id="strength" min="0" max="4" low="2" high="3" optimum="4" value="0" aria-label="ຄວາມເຂັ້ມແຂງຂອງລະຫັດຜ່ານ"></meter>
+        <small id="passwordHint" class="hint">ຢ່າງໜ້ອຍ 8 ຕົວອັກສອນ; ຍິ່ງຍາວຍິ່ງປອດໄພ</small>
+        <small id="passwordError" class="error"></small>
+      </div>
+
+      <div class="field">
+        <label for="confirmPassword">ຢືນຢັນລະຫັດຜ່ານ</label>
+        <div class="password-box">
+          <input id="confirmPassword" name="confirmPassword" type="password" autocomplete="new-password" maxlength="64" required aria-describedby="confirmPasswordError">
+          <button type="button" class="toggle" data-target="confirmPassword" aria-pressed="false">ສະແດງ</button>
+        </div>
+        <small id="confirmPasswordError" class="error"></small>
+      </div>
+
+      <div class="field">
+        <label class="check">
+          <input id="terms" name="terms" type="checkbox" required aria-describedby="termsError">
+          ຂ້ອຍຍອມຮັບເງື່ອນໄຂການນຳໃຊ້
+        </label>
+        <small id="termsError" class="error"></small>
+      </div>
+
+      <button type="submit" class="btn">ລົງທະບຽນ</button>
+    </form>
+
+    <p class="switch">ມີບັນຊີແລ້ວບໍ? <a href="login.html">ເຂົ້າສູ່ລະບົບ</a></p>
+  </main>
+
+  <script src="common.js"></script>
+  <script src="register.js"></script>
+</body>
+</html>
